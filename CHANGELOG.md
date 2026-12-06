@@ -1,9 +1,10 @@
 # Changelog
 
-## Unreleased
+## 0.5.5
 
 - Add typed parameter controls, explicit vendor command tables, atomic SET/readback transactions, and control state deltas.
-- Preserve legacy public control methods and exclude unsupported or placeholder vendor controls.
+- Model ExpertSDR3 Line Out dialect and preserve legacy public control methods while excluding unsupported or placeholder vendor controls.
+- Compile all public entry points before packing.
 
 ## 0.5.4
 
